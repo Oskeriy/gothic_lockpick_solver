@@ -106,7 +106,7 @@ List<Move>? _solveLock(_SolverTask task) {
     final node = queue.removeFirst();
 
     // Limit search depth to 20 moves to keep the solution practical
-    if (node.path.length >= 20) continue;
+    if (node.path.length >= 200) continue;
 
     for (int i = 0; i < task.gateConfigs.length; i++) {
       for (int dir in [1, -1]) {

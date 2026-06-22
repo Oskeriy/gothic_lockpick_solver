@@ -109,7 +109,7 @@ class _LockViewState extends State<LockView> {
                 padding: EdgeInsets.only(top: 32),
                 child: Center(
                   child: Text(
-                    'No solution found within 20 moves.\nCheck gate positions and connections.',
+                    'No solution found.\nCheck gate positions and connections.',
                     textAlign: TextAlign.center,
                     style: TextStyle(color: Color(0xFFEF9A9A), fontWeight: FontWeight.bold, fontSize: 14),
                   ),
