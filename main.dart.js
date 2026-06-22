@@ -19808,7 +19808,7 @@ i.ec(new A.x6(g,A.d([],t.je)))
 h.D(0,g)
 for(g=a.b,s=t.EW;!i.gR(0);){r=i.my()
 q=r.b
-if(q.length>=20)continue
+if(q.length>=200)continue
 for(p=r.a,o=0;o<g.length;++o)for(n=[1,-1],m=0;m<2;++m){l=n[m]
 k=A.amR(p,new A.h6(o,l),g)
 if(k.ga40())continue
@@ -62422,7 +62422,7 @@ k=A.d([new A.AV(l,q,q,q,i,q,q,!1,q,!0,q,k,q)],s)
 if(r.r)k.push(new A.c8(B.zH,A.eG("Searching for optimal path...",A.eH(q,q,j.aN(0.7),q,q,q,q,q,q,q,q,q,B.A8,q,q,q,q,!0,q,q,q,q,q,q,q,q)),q))
 n=A.d([n,B.vk,m,B.I1,A.kH(A.qE(k,B.av,B.ac),q,q)],s)
 if(r.f!=null)n.push(r.RC(p))
-if(r.f==null&&!r.r&&r.w)n.push(B.F8)
+if(r.f==null&&!r.r&&r.w)n.push(B.F7)
 n.push(B.I2)
 return new A.uE(new A.qe(o,0,B.w,!0,new A.IV(q,q,1/0,56),q),A.aeA(A.qE(n,B.au,B.ac),r.e,B.zU,q,B.bn),p.fx,q)},
 RB(a){var s,r=this,q=null,p=a.ok,o=p.w,n=t.E
@@ -62489,7 +62489,7 @@ l=A.d([new A.dc(2,B.fF,o.aN(0.1),B.h,20)],t.sq)
 o=A.ad2(B.Ao,o,g,20)
 j=a.ok.w
 i=t.E
-i=A.d([A.m3(A.d([o,B.vj,A.eG("SOLUTION",j==null?g:j.a0V(2))],i),B.av,B.ac,B.b_),B.F7],i)
+i=A.d([A.m3(A.d([o,B.vj,A.eG("SOLUTION",j==null?g:j.a0V(2))],i),B.av,B.ac,B.b_),B.F8],i)
 o=h.f
 o.toString
 if(J.pZ(o))i.push(B.y0)
@@ -67319,15 +67319,15 @@ B.F3=new A.CA(1,"landscape")
 B.F4=new A.tU(null)
 B.F5=new A.CC(0,"nearestOverlay")
 B.F6=new A.CC(1,"rootOverlay")
-B.zI=new A.aS(0,16,0,16)
-B.zo=new A.AL(null)
-B.F7=new A.c8(B.zI,B.zo,null)
 B.zK=new A.aS(0,32,0,0)
 B.jO=new A.A(1,0.9372549019607843,0.6039215686274509,0.6039215686274509,B.f)
 B.K6=new A.j(!0,B.jO,null,null,null,null,14,B.a2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.N7=new A.hq("No solution found within 20 moves.\nCheck gate positions and connections.",null,B.K6,B.dG,null)
+B.N7=new A.hq("No solution found.\nCheck gate positions and connections.",null,B.K6,B.dG,null)
 B.y1=new A.kG(B.a0,null,null,B.N7,null)
-B.F8=new A.c8(B.zK,B.y1,null)
+B.F7=new A.c8(B.zK,B.y1,null)
+B.zI=new A.aS(0,16,0,16)
+B.zo=new A.AL(null)
+B.F8=new A.c8(B.zI,B.zo,null)
 B.aP=new A.CG(0,"fill")
 B.aQ=new A.CG(1,"stroke")
 B.Fa=new A.jr(1/0)
